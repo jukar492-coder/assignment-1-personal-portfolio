@@ -1,0 +1,140 @@
+.pp {
+    background-color: #194370;
+    color: white;
+    padding: 10px;
+    width: 70%;
+    text-align: center;
+    margin: auto;
+    border-radius: 15px;
+    margin-bottom: 20px;
+}
+
+.pp table {
+    margin: auto;
+}
+
+.pp button {
+    background-color: rgb(27, 85, 161);
+    color: white;
+    height: 30px;
+    text-align: center;
+    margin: auto;
+    border-radius: 20px;
+    border: none;
+}
+
+.About-Me {
+    background-color: rgb(245, 245, 245);
+    padding: 20px;
+    width: 70%;
+    margin: auto;
+    border-radius: 15px;
+    margin-bottom: 20px;
+
+}
+
+.About-Me img {
+    width: 200px;
+    height: 200px;
+    border-radius: 50%;
+    margin: 20px;
+    border: 5px white solid;
+}
+
+.About-Me span {
+    color:  #2f69a7;
+    font-size: larger;
+
+}
+
+.About-Me button {
+    height: 40px;
+    background-color:  #26588f;
+    color: white;
+    border-radius: 10px;
+    border: none;
+}
+
+.My-Skills {
+    background-color: rgb(245, 245, 245);
+    padding: 20px;
+    width: 70%;
+    margin: auto;
+    border-radius: 15px;
+    margin-bottom: 20px;
+}
+
+.My-Skills span {
+    color:  #194370;
+
+}
+
+.card {
+    background-color: rgb(230, 237, 245);
+    padding: 8px;
+    margin: auto;
+    border-radius: 20px;
+}
+
+.Experience {
+    background-color: rgb(245, 245, 245);
+    padding: 20px;
+    width: 70%;
+    margin: auto;
+    border-radius: 15px;
+    margin-bottom: 20px;
+}
+
+.my-Experience img,
+.my-Experience2 img {
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+    margin: 20px;
+    border: 5px white solid;
+}
+
+
+.my-Experience,
+.my-Experience2 {
+    background-color: rgb(230, 237, 245);
+    padding: 10px;
+    width: 95%;
+    border-radius: 20px;
+    border-left: 4px  #194370 solid;
+    margin-bottom: 20px;
+}
+
+.Experience span {
+    color:  #194370;
+}
+
+.Contact {
+    background-color:  #194370;
+    width: 70%;
+    color: white;
+    padding: 20px;
+    margin: auto;
+    border-radius: 20px;
+    margin-bottom: 20px;
+}
+
+.Contact1 {
+    background-color:  rgb(27, 85, 161);
+    color: white;
+    height: 25px;
+    border-radius: 10px;
+    border: none;
+}
+footer{
+    background-color: #022449;
+    color: white;
+    width: 70%;
+    padding: 20px;
+    margin: auto;
+    text-align: center;
+    border-radius: 10px;
+}
+footer span{
+    color:  #417fc1;
+}
